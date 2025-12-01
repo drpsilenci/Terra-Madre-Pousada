@@ -1,0 +1,146 @@
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: Arial, sans-serif; line-height:1.5; color:#333; }
+img { max-width:100%; display:block; }
+
+header {
+    background:#003366;
+    color:white;
+    padding:15px 20px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    flex-wrap:wrap;
+}
+.logo { font-size:1.8rem; font-weight:bold; }
+.logo span { font-size:1rem; }
+nav a {
+    color:white;
+    text-decoration:none;
+    margin-left:30px;
+    font-weight:bold;
+    text-transform:uppercase;
+}
+nav a:hover { text-decoration:underline; }
+
+.hero img { width:100%; }
+
+.secao { padding:60px 20px; text-align:center; }
+.secao h2 { color:#003366; margin-bottom:40px; font-size:2rem; }
+.bege { background:#f5e6d3; }
+
+.vantagens-grid {
+    display:flex;
+    justify-content:center;
+    flex-wrap:wrap;
+    gap:50px;
+}
+.vantagem i { font-size:80px; color:#c07b49; }
+.vantagem h3 { margin-top:15px; color:#003366; }
+
+.suite-preview {
+    display:flex;
+    flex-wrap:wrap;
+    margin:40px auto;
+    max-width:1000px;
+    background:white;
+    border-radius:10px;
+    overflow:hidden;
+    box-shadow:0 4px 10px rgba(0,0,0,0.1);
+}
+.suite-preview img { width:100%; }
+.suite-preview .texto { padding:30px; text-align:left; }
+.suite-preview h3 { color:#003366; font-size:1.8rem; margin-bottom:15px; }
+.btn {
+    display:inline-block;
+    background:#003366;
+    color:white;
+    padding:10px 30px;
+    border-radius:25px;
+    margin-top:20px;
+    text-decoration:none;
+}
+
+.localizacao h2 { color:#003366; }
+
+.cta { padding:80px 20px; background:white; text-align:center; }
+.cta h2 { color:#25d366; font-size:3rem; }
+.whatsapp { font-size:2.5rem; margin:30px 0; }
+.whatsapp a { color:#25d366; text-decoration:none; }
+.whatsapp i { margin-right:10px; }
+.endereco { color:#777; }
+
+.suite-detalhe { max-width:1000px; margin:60px auto; background:white; border-radius:15px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,0.1); }
+.cabecalho-suite {
+    background:#f0e0cd;
+    padding:20px;
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:space-between;
+    align-items:center;
+    gap:15px;
+}
+.btn-reserve {
+    background:#003366;
+    color:white;
+    padding:10px 25px;
+    border-radius:25px;
+    text-decoration:none;
+}
+.preco { font-size:2rem; font-weight:bold; color:#003366; }
+.estrelas { background:#003366; color:white; padding:8px 20px; border-radius:25px; }
+
+.imagem-carrossel { position:relative; }
+.imagem-carrossel img { width:100%; }
+.seta {
+    position:absolute;
+    top:50%;
+    transform:translateY(-50%);
+    background:rgba(255,255,255,0.8);
+    width:50px; height:50px;
+    line-height:50px;
+    font-size:30px;
+    cursor:pointer;
+}
+.seta.esquerda { left:10px; }
+.seta.direita { right:10px; }
+
+.descricao-suite { padding:30px; text-align:left; }
+.comentario {
+    background:#f9f9f9;
+    padding:20px;
+    border-radius:10px;
+    margin-top:30px;
+}
+
+/* Responsivo simples */
+@media (min-width: 768px) {
+    .suite-preview { flex-wrap:nowrap; }
+ .suite-preview img { width:40%; }
+ .suite-preview .texto { width:60%; }
+}
+
+.logo-link {
+    display: block;
+    height: 60px;          /* ajuste esse valor se a sua logo for maior/menor */
+}
+
+.logo {
+    height: 100%;
+    width: auto;
+    display: block;
+}
+
+/*  deixa a logo um pouco menor no celular */
+@media (max-width: 768px) {
+    .logo-link {
+        height: 50px;
+    }
+}
+
+.localizacao img {
+    display: block;
+    width: 100%;
+    max-width: 1200px;     /* limita a largura máxima em telas grandes */
+    margin: 0 auto;
+    border-radius: 10px;   /* cantos arredondados como nas outras imagens */
+}
